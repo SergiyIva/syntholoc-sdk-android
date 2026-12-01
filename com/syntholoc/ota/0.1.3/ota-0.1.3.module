@@ -1,0 +1,87 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.syntholoc",
+    "module": "ota",
+    "version": "0.1.3",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "ota-0.1.3.aar",
+          "url": "ota-0.1.3.aar",
+          "size": 57431,
+          "sha512": "98b11cb010d84b0672118816f55940bc1befb7b8b438d8ed094f3806ef1d2f7ffc95d0659990c75c769be0a0f08f22076d139c7643a39de3a932ac86f8eb8aad",
+          "sha256": "1ed9b591706318c9d53163aaf5230af4f852eb682cbf143dd2e3363c8078bdc2",
+          "sha1": "60fad440901130605160978bdd2b4cf373e1f98a",
+          "md5": "5b14545cd9f348b8af9b7d0e71a63bcc"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "ota-0.1.3.aar",
+          "url": "ota-0.1.3.aar",
+          "size": 57431,
+          "sha512": "98b11cb010d84b0672118816f55940bc1befb7b8b438d8ed094f3806ef1d2f7ffc95d0659990c75c769be0a0f08f22076d139c7643a39de3a932ac86f8eb8aad",
+          "sha256": "1ed9b591706318c9d53163aaf5230af4f852eb682cbf143dd2e3363c8078bdc2",
+          "sha1": "60fad440901130605160978bdd2b4cf373e1f98a",
+          "md5": "5b14545cd9f348b8af9b7d0e71a63bcc"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "ota-0.1.3-sources.jar",
+          "url": "ota-0.1.3-sources.jar",
+          "size": 12702,
+          "sha512": "20684d12fd680f68d7d7365e92a54bd6973042531c80e0148ec844a9d0596d884b8507afbe78097f88ae74e5e3a2167eede359940f7a154467010c12e1b315d8",
+          "sha256": "bdc00351c6ab03c92b4131dac91e48675f6e326e367b2db3900722da10c10d03",
+          "sha1": "80fe6681cf06353707810a2c0b15ac491f190693",
+          "md5": "bd81c45ec54b1714589a767f85891307"
+        }
+      ]
+    }
+  ]
+}

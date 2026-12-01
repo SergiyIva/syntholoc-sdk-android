@@ -1,0 +1,124 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.syntholoc",
+    "module": "ota-compose",
+    "version": "0.1.3",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.syntholoc",
+          "module": "ota",
+          "version": {
+            "requires": "0.1.3"
+          }
+        },
+        {
+          "group": "androidx.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.6.8"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "ota-compose-0.1.3.aar",
+          "url": "ota-compose-0.1.3.aar",
+          "size": 6636,
+          "sha512": "3adebb74157084109d079e169968ebf1c7a69fb782516b07c043e60d1cf446f17d9fffdc89134f1e3ab6b6fb5177d2644df21066e1f792f2cb5eb93edfa0cb48",
+          "sha256": "7b0d1b291044dbf604de96f36fb21362ef3999dbebba3f1aabfe191e2e09360f",
+          "sha1": "b743f1c78323d3d6c0d1f2454afa0c594979bd84",
+          "md5": "c365925a381e7ad8c4973decfef68406"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.0"
+          }
+        },
+        {
+          "group": "androidx.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.6.8"
+          }
+        },
+        {
+          "group": "com.syntholoc",
+          "module": "ota",
+          "version": {
+            "requires": "0.1.3"
+          }
+        },
+        {
+          "group": "androidx.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.6.8"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "ota-compose-0.1.3.aar",
+          "url": "ota-compose-0.1.3.aar",
+          "size": 6636,
+          "sha512": "3adebb74157084109d079e169968ebf1c7a69fb782516b07c043e60d1cf446f17d9fffdc89134f1e3ab6b6fb5177d2644df21066e1f792f2cb5eb93edfa0cb48",
+          "sha256": "7b0d1b291044dbf604de96f36fb21362ef3999dbebba3f1aabfe191e2e09360f",
+          "sha1": "b743f1c78323d3d6c0d1f2454afa0c594979bd84",
+          "md5": "c365925a381e7ad8c4973decfef68406"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "ota-compose-0.1.3-sources.jar",
+          "url": "ota-compose-0.1.3-sources.jar",
+          "size": 1447,
+          "sha512": "9e025fef1e3885f38149e8b40ee50df38c89cdad8618e1ac46a2652584bb54d032491bdcd5521b79aded580bc92297bb9c7807841dfd96369e10f292a59a86c7",
+          "sha256": "be201eb94fd3434d11c99191effe40c548072c0280476ad74a014c0bad48e8b7",
+          "sha1": "c775a3e09f80cf277750735d8996a9d29e1bacaa",
+          "md5": "2487800efba8399d266a1e6bf20ed605"
+        }
+      ]
+    }
+  ]
+}
