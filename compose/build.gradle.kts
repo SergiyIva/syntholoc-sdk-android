@@ -1,24 +1,30 @@
 plugins {
     id("com.android.library")
-    id("org.jetbrains.kotlin.android")
-    id("org.jetbrains.kotlin.plugin.compose") version "2.2.0"
+    id("org.jetbrains.kotlin.plugin.compose")
     id("maven-publish")
 }
 group = "com.syntholoc"
-version = providers.gradleProperty("sdkVersion").getOrElse("0.1.2")
+version = providers.gradleProperty("sdkVersion").getOrElse("0.1.3")
 android {
     namespace = "com.syntholoc.ota.compose"
     compileSdk = 35
     defaultConfig { minSdk = 24; testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner" }
     compileOptions { sourceCompatibility = JavaVersion.VERSION_17; targetCompatibility = JavaVersion.VERSION_17 }
-    kotlinOptions { jvmTarget = "17" }
     buildFeatures { compose = true }
-    sourceSets.getByName("testDebug").java.srcDir("src/sharedTest/kotlin")
-    sourceSets.getByName("androidTest").java.srcDir("src/sharedTest/kotlin")
+    sourceSets.getByName("testDebug").kotlin.directories.add("src/sharedTest/kotlin")
+    sourceSets.getByName("androidTest").kotlin.directories.add("src/sharedTest/kotlin")
     testOptions { unitTests.isIncludeAndroidResources = true }
     publishing { singleVariant("release") { withSourcesJar() } }
 }
+kotlin {
+    // Keep published Kotlin metadata readable by applications on Kotlin 2.2.
+    compilerOptions {
+        languageVersion = org.jetbrains.kotlin.gradle.dsl.KotlinVersion.KOTLIN_2_2
+        apiVersion = org.jetbrains.kotlin.gradle.dsl.KotlinVersion.KOTLIN_2_2
+    }
+}
 dependencies {
+    implementation("org.jetbrains.kotlin:kotlin-stdlib:2.2.0")
     api(project(":"))
     api("androidx.compose.runtime:runtime:1.6.8")
     implementation("androidx.compose.ui:ui:1.6.8")
